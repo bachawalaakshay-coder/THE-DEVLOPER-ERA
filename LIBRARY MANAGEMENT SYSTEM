@@ -1,1 +1,176 @@
-start soon
+#include<stdio.h>
+#include<stdlib.h>
+#include<string.h>
+int main()
+{
+    char key[100];
+    int choice,book_choice,reading_choice,reading_choice1,reading_choice2,reading_choice3,i,complaint;
+    char book[10][60]= {"alchemist","The art of being alone","The time meachine","The 5 am club","Atomic habits","Ram ansh","The money","The indian traditional","Indian kings","Krishna s maya"}
+    label :
+    printf("MENU\n");
+    printf("1) Add book\n");
+    printf("2) complaint a book\n");
+    printf("3) choose a book\n");
+    printf("4) search a book\n");
+    printf("5) return a book\n");
+    printf("6) Exit (press 0)\n");
+    printf("enter your choice\n");
+    scanf("%d",&choice);
+    switch(choice)
+    {
+    case 1:
+        printf("enter the name of the book you wanna recommend to add\n");
+        fgets(book,10,stdin);
+        fputs(book,stdout);
+        break;
+    case 2:
+        printf("what made you feel sad about our book\n");
+        printf("1) content\n");
+        printf("2) quality\n");
+        printf("3) other reason\n");
+        scanf("%d",&complaint);
+        printf("🥹🥹 THANKS for your valuable feedback on our book we will update as soon as possible\n");
+        break ;
+    case 3:
+        printf("enter the book you wanna read");
+        for(i=0; i<10; i++)
+        {
+            printf("%s",book[i]);
+        }
+        scanf("%d",&book_choice);
+        switch(book_choice)
+        {
+        case 1:
+
+            printf("====================================================================\n");
+            printf("                  THE ALCHEMIST - BY PAULO COELHO                   \n");
+            printf("====================================================================\n\n");
+
+            // PAGE 1
+            printf("--- PAGE 1: THE SHEPHERD'S DREAM AND THE KING OF SALEM ---\n\n");
+            printf("Santiago is a young Spanish shepherd who abandoned the seminary because\n");
+            printf("he wanted to travel and see the world rather than become a priest.\n");
+            printf("While sleeping under a sycamore tree inside an abandoned church,\n");
+            printf("Santiago has the same dream twice: a child tells him to travel to the\n");
+            printf("Egyptian pyramids to find a hidden treasure.\n\n");
+            printf("Uncertain what to do, Santiago visits an old Gypsy woman in Tarifa,\n");
+            printf("who interprets the dream literally and demands one-tenth of the\n");
+            printf("treasure in exchange for her advice. Disappointed, Santiago sits on a\n");
+            printf("plaza bench reading a book when an old man strikes up a conversation\n");
+            printf("and reveals himself to be Melchizedek, the King of Salem.\n\n");
+            printf("Melchizedek explains that everyone has a \"Personal Legend\" -- what they\n");
+            printf("have always wanted to accomplish -- and tells Santiago that when you\n");
+            printf("truly want something, the universe conspires to help you achieve it.\n");
+            printf("Giving Santiago two divining stones named Urim and Thummim to read\n");
+            printf("omens, the old king convinces him to sell his sheep, buy a ticket\n");
+            printf("across the Strait of Gibraltar, and begin his journey to Africa.\n\n");
+            printf("wanna continue??");
+            printf("1) yes ");
+            printf("2) No");
+            scanf("%d",&reading_choice);
+            if(reading_choice==1)
+            {
+                printf("--- PAGE 2: BETRAYAL IN TANGIER AND THE CRYSTAL SHOP ---\n\n");
+                printf("Santiago arrives in the bustling port city of Tangier, Morocco, where\n");
+                printf("he speaks no Arabic and quickly trusts a young man who offers to guide\n");
+                printf("him to the pyramids. In the crowded marketplace, the guide steals all\n");
+                printf("of Santiago's money, leaving him completely penniless and tempted to\n");
+                printf("give up and return to his life as a shepherd.\n\n");
+                printf("Remembering Melchizedek's advice, Santiago consults Urim and Thummim,\n");
+                printf("realizes he is an adventurer in quest of his treasure, and decides to\n");
+                printf("earn money to continue. He begins working for a struggling crystal\n");
+                printf("merchant on top of a steep hill, polishing glassware and learning Arabic.\n\n");
+                printf("Over nearly a year, Santiago introduces new ideas -- such as building an\n");
+                printf("outside display case and serving mint tea in crystal glasses -- which\n");
+                printf("make the shop wildly profitable. Although the merchant dreams of visiting\n");
+                printf("Mecca, he admits he is afraid to fulfill his dream because he fears\n");
+                printf("having nothing left to live for afterward. Having earned enough money to\n");
+                printf("buy a new flock twice over, Santiago decides to press on to the pyramids.\n\n");
+            }
+            else {
+            printf("thank you for reading");
+            goto label;
+            }
+                        printf("wanna continue??");
+            printf("1) yes ");
+            printf("2) No");
+            scanf("%d",&reading_choice1);
+            if(reading_choice1==1){
+            // PAGE 3
+            printf("--- PAGE 3: CROSSING THE SAHARA AND THE ENGLISHMAN ---\n\n");
+            printf("Santiago joins a massive camel caravan preparing to cross the vast,\n");
+            printf("dangerous Sahara Desert, where tribal wars have recently broken out.\n");
+            printf("On the journey, Santiago befriends an Englishman who has spent years\n");
+            printf("studying books in search of the Philosopher's Stone, the Elixir of\n");
+            printf("Life, and a famous 200-year-old alchemist living at the Al-Fayoum oasis.\n\n");
+            printf("The two men swap perspectives: the Englishman tries to learn from\n");
+            printf("Santiago's intuitive understanding of omens, while Santiago tries to\n");
+            printf("read the Englishman's dense alchemy texts. As they travel for weeks\n");
+            printf("across endless dunes, Santiago learns to observe the desert closely,\n");
+            printf("discovering that all things are connected through the \"Soul of the World.\"\n");
+            printf("A wise camel driver also teaches Santiago that the secret to happiness\n");
+            printf("is living fully in the present moment rather than worrying about the future.\n\n");
+            }
+            else {
+            printf("thank you for reading");
+            goto label;
+            }
+            printf("wanna continue??");
+            printf("1) yes ");
+            printf("2) No");
+            scanf("%d",&reading_choice2);
+            if(reading_choice2==1){
+            printf("--- PAGE 4: THE AL-FAYOUM OASIS, FATIMA, AND THE ALCHEMIST ---\n\n");
+            printf("Because of escalating tribal warfare, the caravan stops at the Al-Fayoum\n");
+            printf("oasis, a neutral territory where thousands live peacefully among date\n");
+            printf("palms and wells. While helping the Englishman search for the alchemist,\n");
+            printf("Santiago meets a young desert woman named Fatima at a well and instantly\n");
+            printf("falls in love with her.\n\n");
+            printf("When Santiago considers abandoning his treasure hunt to stay with her,\n");
+            printf("Fatima tells him that true love never prevents someone from pursuing\n");
+            printf("their Personal Legend, promising to wait for him. Walking into the desert\n");
+            printf("to reflect, Santiago sees two hawks fighting in the sky and receives a\n");
+            printf("sudden vision of an invading army attacking the neutral oasis.\n\n");
+            printf("Santiago warns the tribal chieftains; the next day, armed riders attack\n");
+            printf("Al-Fayoum, and the prepared defenders defeat them, rewarding Santiago\n");
+            printf("with gold and naming him counselor of the oasis. That night, a horseman\n");
+            printf("dressed in black tests Santiago's courage at swordpoint -- revealing\n");
+            printf("himself to be the Alchemist, who agrees to guide Santiago to the pyramids.\n\n");
+            }
+            else {
+            printf("thank you for reading");
+            goto label;
+            }
+            printf("wanna continue??");
+            printf("1) yes ");
+            printf("2) No");
+            scanf("%d",&reading_choice3);
+            if(reading_choice3==1){
+            printf("--- PAGE 5: TURNING INTO THE WIND AND THE TRUE TREASURE ---\n\n");
+            printf("Riding together toward the pyramids, the Alchemist teaches Santiago to\n");
+            printf("listen to his heart, explaining that the fear of suffering is worse than\n");
+            printf("suffering itself. Days away from their goal, armed tribesmen capture\n");
+            printf("both men, suspecting them of being spies. To save their lives, the\n");
+            printf("Alchemist gives away Santiago's gold and tells the chief that Santiago\n");
+            printf("can destroy their camp by turning himself into the wind within three days.\n\n");
+            printf("On the third day, Santiago speaks to the desert, the wind, and the sun,\n");
+            printf("tapping into the Soul of the World until a massive sandstorm erupts,\n");
+            printf("allowing him to vanish and reappear across the camp. Impressed, the\n");
+            printf("tribesmen release them, and the Alchemist parts ways with Santiago at a\n");
+            printf("Coptic monastery after turning lead into gold for Santiago's return trip.\n\n");
+            printf("Alone at the pyramids, Santiago digs where his tears fall, only to be\n");
+            printf("beaten and robbed by refugees who mock him -- one of whom mentions his\n");
+            printf("own recurring dream of a treasure buried under a sycamore tree inside a\n");
+            printf("ruined church in Spain. Overjoyed, Santiago returns to Andalusia, digs\n");
+            printf("beneath the sycamore tree, and uncovers a chest of ancient Spanish gold\n");
+            printf("coins and jewels before setting off to reunite with Fatima.\n\n");
+            printf("====================================================================\n");
+            }
+             printf("wow!!! you just completed one book");
+             break;
+         case 2:    
+        }
+
+
+    }
+}
