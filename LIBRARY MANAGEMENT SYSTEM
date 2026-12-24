@@ -1,12 +1,13 @@
 #include<stdio.h>
 #include<stdlib.h>
 #include<string.h>
+#include<conio.h>
 int main()
 {
     char key[100];
     int choice,book_choice,reading_choice,reading_choice1,reading_choice2,reading_choice3,i,complaint;
-    char book[10][60]= {"alchemist","The art of being alone","The time meachine","The 5 am club","Atomic habits","Ram ansh","The money","The indian traditional","Indian kings","Krishna s maya"}
-    label :
+    char book[10][60]= {"alchemist","The art of being alone","The time meachine","The 5 am club","Atomic habits","Ram ansh","The money","The indian traditional","Indian kings","Krishna s maya"};
+label :
     printf("MENU\n");
     printf("1) Add book\n");
     printf("2) complaint a book\n");
@@ -35,7 +36,7 @@ int main()
         printf("enter the book you wanna read");
         for(i=0; i<10; i++)
         {
-            printf("%s",book[i]);
+            printf("%d) %s\n",i+1,book[i]);
         }
         scanf("%d",&book_choice);
         switch(book_choice)
@@ -68,6 +69,7 @@ int main()
             printf("1) yes ");
             printf("2) No");
             scanf("%d",&reading_choice);
+            clrscr();
             if(reading_choice==1)
             {
                 printf("--- PAGE 2: BETRAYAL IN TANGIER AND THE CRYSTAL SHOP ---\n\n");
@@ -88,89 +90,195 @@ int main()
                 printf("buy a new flock twice over, Santiago decides to press on to the pyramids.\n\n");
             }
             else {
-            printf("thank you for reading");
-            goto label;
+                printf("thank you for reading");
+                goto label;
             }
-                        printf("wanna continue??");
+            printf("wanna continue??");
             printf("1) yes ");
             printf("2) No");
             scanf("%d",&reading_choice1);
-            if(reading_choice1==1){
-            // PAGE 3
-            printf("--- PAGE 3: CROSSING THE SAHARA AND THE ENGLISHMAN ---\n\n");
-            printf("Santiago joins a massive camel caravan preparing to cross the vast,\n");
-            printf("dangerous Sahara Desert, where tribal wars have recently broken out.\n");
-            printf("On the journey, Santiago befriends an Englishman who has spent years\n");
-            printf("studying books in search of the Philosopher's Stone, the Elixir of\n");
-            printf("Life, and a famous 200-year-old alchemist living at the Al-Fayoum oasis.\n\n");
-            printf("The two men swap perspectives: the Englishman tries to learn from\n");
-            printf("Santiago's intuitive understanding of omens, while Santiago tries to\n");
-            printf("read the Englishman's dense alchemy texts. As they travel for weeks\n");
-            printf("across endless dunes, Santiago learns to observe the desert closely,\n");
-            printf("discovering that all things are connected through the \"Soul of the World.\"\n");
-            printf("A wise camel driver also teaches Santiago that the secret to happiness\n");
-            printf("is living fully in the present moment rather than worrying about the future.\n\n");
+            clrscr();
+            if(reading_choice1==1) {
+                // PAGE 3
+                printf("--- PAGE 3: CROSSING THE SAHARA AND THE ENGLISHMAN ---\n\n");
+                printf("Santiago joins a massive camel caravan preparing to cross the vast,\n");
+                printf("dangerous Sahara Desert, where tribal wars have recently broken out.\n");
+                printf("On the journey, Santiago befriends an Englishman who has spent years\n");
+                printf("studying books in search of the Philosopher's Stone, the Elixir of\n");
+                printf("Life, and a famous 200-year-old alchemist living at the Al-Fayoum oasis.\n\n");
+                printf("The two men swap perspectives: the Englishman tries to learn from\n");
+                printf("Santiago's intuitive understanding of omens, while Santiago tries to\n");
+                printf("read the Englishman's dense alchemy texts. As they travel for weeks\n");
+                printf("across endless dunes, Santiago learns to observe the desert closely,\n");
+                printf("discovering that all things are connected through the \"Soul of the World.\"\n");
+                printf("A wise camel driver also teaches Santiago that the secret to happiness\n");
+                printf("is living fully in the present moment rather than worrying about the future.\n\n");
             }
             else {
-            printf("thank you for reading");
-            goto label;
+                printf("thank you for reading");
+                goto label;
             }
             printf("wanna continue??");
             printf("1) yes ");
             printf("2) No");
             scanf("%d",&reading_choice2);
-            if(reading_choice2==1){
-            printf("--- PAGE 4: THE AL-FAYOUM OASIS, FATIMA, AND THE ALCHEMIST ---\n\n");
-            printf("Because of escalating tribal warfare, the caravan stops at the Al-Fayoum\n");
-            printf("oasis, a neutral territory where thousands live peacefully among date\n");
-            printf("palms and wells. While helping the Englishman search for the alchemist,\n");
-            printf("Santiago meets a young desert woman named Fatima at a well and instantly\n");
-            printf("falls in love with her.\n\n");
-            printf("When Santiago considers abandoning his treasure hunt to stay with her,\n");
-            printf("Fatima tells him that true love never prevents someone from pursuing\n");
-            printf("their Personal Legend, promising to wait for him. Walking into the desert\n");
-            printf("to reflect, Santiago sees two hawks fighting in the sky and receives a\n");
-            printf("sudden vision of an invading army attacking the neutral oasis.\n\n");
-            printf("Santiago warns the tribal chieftains; the next day, armed riders attack\n");
-            printf("Al-Fayoum, and the prepared defenders defeat them, rewarding Santiago\n");
-            printf("with gold and naming him counselor of the oasis. That night, a horseman\n");
-            printf("dressed in black tests Santiago's courage at swordpoint -- revealing\n");
-            printf("himself to be the Alchemist, who agrees to guide Santiago to the pyramids.\n\n");
+            clrscr();
+            if(reading_choice2==1) {
+                printf("--- PAGE 4: THE AL-FAYOUM OASIS, FATIMA, AND THE ALCHEMIST ---\n\n");
+                printf("Because of escalating tribal warfare, the caravan stops at the Al-Fayoum\n");
+                printf("oasis, a neutral territory where thousands live peacefully among date\n");
+                printf("palms and wells. While helping the Englishman search for the alchemist,\n");
+                printf("Santiago meets a young desert woman named Fatima at a well and instantly\n");
+                printf("falls in love with her.\n\n");
+                printf("When Santiago considers abandoning his treasure hunt to stay with her,\n");
+                printf("Fatima tells him that true love never prevents someone from pursuing\n");
+                printf("their Personal Legend, promising to wait for him. Walking into the desert\n");
+                printf("to reflect, Santiago sees two hawks fighting in the sky and receives a\n");
+                printf("sudden vision of an invading army attacking the neutral oasis.\n\n");
+                printf("Santiago warns the tribal chieftains; the next day, armed riders attack\n");
+                printf("Al-Fayoum, and the prepared defenders defeat them, rewarding Santiago\n");
+                printf("with gold and naming him counselor of the oasis. That night, a horseman\n");
+                printf("dressed in black tests Santiago's courage at swordpoint -- revealing\n");
+                printf("himself to be the Alchemist, who agrees to guide Santiago to the pyramids.\n\n");
             }
             else {
-            printf("thank you for reading");
-            goto label;
+                printf("thank you for reading");
+                goto label;
             }
             printf("wanna continue??");
             printf("1) yes ");
             printf("2) No");
             scanf("%d",&reading_choice3);
-            if(reading_choice3==1){
-            printf("--- PAGE 5: TURNING INTO THE WIND AND THE TRUE TREASURE ---\n\n");
-            printf("Riding together toward the pyramids, the Alchemist teaches Santiago to\n");
-            printf("listen to his heart, explaining that the fear of suffering is worse than\n");
-            printf("suffering itself. Days away from their goal, armed tribesmen capture\n");
-            printf("both men, suspecting them of being spies. To save their lives, the\n");
-            printf("Alchemist gives away Santiago's gold and tells the chief that Santiago\n");
-            printf("can destroy their camp by turning himself into the wind within three days.\n\n");
-            printf("On the third day, Santiago speaks to the desert, the wind, and the sun,\n");
-            printf("tapping into the Soul of the World until a massive sandstorm erupts,\n");
-            printf("allowing him to vanish and reappear across the camp. Impressed, the\n");
-            printf("tribesmen release them, and the Alchemist parts ways with Santiago at a\n");
-            printf("Coptic monastery after turning lead into gold for Santiago's return trip.\n\n");
-            printf("Alone at the pyramids, Santiago digs where his tears fall, only to be\n");
-            printf("beaten and robbed by refugees who mock him -- one of whom mentions his\n");
-            printf("own recurring dream of a treasure buried under a sycamore tree inside a\n");
-            printf("ruined church in Spain. Overjoyed, Santiago returns to Andalusia, digs\n");
-            printf("beneath the sycamore tree, and uncovers a chest of ancient Spanish gold\n");
-            printf("coins and jewels before setting off to reunite with Fatima.\n\n");
-            printf("====================================================================\n");
+            clrscr();
+            if(reading_choice3==1) {
+                printf("--- PAGE 5: TURNING INTO THE WIND AND THE TRUE TREASURE ---\n\n");
+                printf("Riding together toward the pyramids, the Alchemist teaches Santiago to\n");
+                printf("listen to his heart, explaining that the fear of suffering is worse than\n");
+                printf("suffering itself. Days away from their goal, armed tribesmen capture\n");
+                printf("both men, suspecting them of being spies. To save their lives, the\n");
+                printf("Alchemist gives away Santiago's gold and tells the chief that Santiago\n");
+                printf("can destroy their camp by turning himself into the wind within three days.\n\n");
+                printf("On the third day, Santiago speaks to the desert, the wind, and the sun,\n");
+                printf("tapping into the Soul of the World until a massive sandstorm erupts,\n");
+                printf("allowing him to vanish and reappear across the camp. Impressed, the\n");
+                printf("tribesmen release them, and the Alchemist parts ways with Santiago at a\n");
+                printf("Coptic monastery after turning lead into gold for Santiago's return trip.\n\n");
+                printf("Alone at the pyramids, Santiago digs where his tears fall, only to be\n");
+                printf("beaten and robbed by refugees who mock him -- one of whom mentions his\n");
+                printf("own recurring dream of a treasure buried under a sycamore tree inside a\n");
+                printf("ruined church in Spain. Overjoyed, Santiago returns to Andalusia, digs\n");
+                printf("beneath the sycamore tree, and uncovers a chest of ancient Spanish gold\n");
+                printf("coins and jewels before setting off to reunite with Fatima.\n\n");
+                printf("====================================================================\n");
+                printf("wow!!! you just completed one book\n");
             }
-             printf("wow!!! you just completed one book");
-             break;
-         case 2:    
+            break;
+        case 2:
+            printf("\n+====================================================================+\n");
+            printf("|             THE ART OF BEING ALONE - Renuka Gavrani                |\n");
+            printf("+====================================================================+\n\n");
+
+            printf("  [ PAGE 1 OF 5 : BEING ALONE VS. FEELING LONELY ]\n");
+            printf("  ------------------------------------------------------------------\n");
+            printf("  Being alone is simply a physical state of being with yourself,\n");
+            printf("  whereas loneliness is a painful mindset built on self-doubt.\n");
+            printf("  Many people romanticize loneliness and act like victims when left\n");
+            printf("  behind, waiting for someone else to fix their unhappiness.\n\n");
+            printf("  The first step is breaking this habit by realizing that being alone\n");
+            printf("  is not a curse. When you stop treating aloneness like a cage, it\n");
+            printf("  transforms into peaceful solitude--a safe home where you no longer\n");
+            printf("  rely on constant outside attention to feel worthy.\n\n\n");
+            printf("wanna continue??");
+            printf("1) yes ");
+            printf("2) No");
+            scanf("%d",&reading_choice);
+            clrscr();
+            if(reading_choice==1)
+            {
+                printf("  [ PAGE 2 OF 5 : DROPPING MASKS AND FINDING YOUR TRUE SELF ]\n");
+                printf("  ------------------------------------------------------------------\n");
+                printf("  People often fear being alone because they spend so much energy\n");
+                printf("  trying to fit in and please everyone around them. You act one way\n");
+                printf("  with friends, another way at work, and another way with family\n");
+                printf("  until you lose touch with who you really are.\n\n");
+                printf("  Hiding your true identity makes spending time alone uncomfortable\n");
+                printf("  because you barely know yourself. Learning how to be yourself means\n");
+                printf("  dropping those fake personas, stopping the chase for approval, and\n");
+                printf("  accepting your real thoughts, flaws, and values.\n\n\n");
+            }
+            else {
+                printf("thank you for reading");
+                goto label;
+            }
+            printf("wanna continue??");
+            printf("1) yes ");
+            printf("2) No");
+            scanf("%d",&reading_choice1);
+            clrscr();
+            if(reading_choice1==1) {
+                printf("  [ PAGE 3 OF 5 : PRACTICING THE ART OF SOLITUDE ]\n");
+                printf("  ------------------------------------------------------------------\n");
+                printf("  Just like your stomach needs time to digest food, your mind needs\n");
+                printf("  quiet breaks to process emotions and daily stress. Modern life keeps\n");
+                printf("  you distracted with endless noise, screens, and social media,\n");
+                printf("  leaving no space for original thought.\n\n");
+                printf("  Practicing the art of being alone means intentionally setting aside\n");
+                printf("  phone-free time to sit with your thoughts, journal, walk, or simply\n");
+                printf("  get bored. A calm, uncluttered mind naturally becomes more creative,\n");
+                printf("  focused, and emotionally balanced.\n\n\n");
+            }
+            else {
+                printf("thank you for reading");
+                goto label;
+            }
+            printf("wanna continue??");
+            printf("1) yes ");
+            printf("2) No");
+            scanf("%d",&reading_choice2);
+            clrscr();
+            if(reading_choice2==1) {
+                printf("  [ PAGE 4 OF 5 : TURNING SOLITUDE INTO A GROWTH PERIOD ]\n");
+                printf("  ------------------------------------------------------------------\n");
+                printf("  Once you enjoy your own company, alone time stops feeling empty and\n");
+                printf("  becomes your greatest period of personal growth. Instead of waiting\n");
+                printf("  on others, make your goals, skills, and dreams your new best\n");
+                printf("  friends.\n\n");
+                printf("  Design a personalized dream life plan based on what you truly want\n");
+                printf("  rather than society's checklist. Write down five things you want to\n");
+                printf("  improve, pick the most important one, and take small, consistent\n");
+                printf("  daily actions until you become the person you envision.\n\n\n");
+            }
+            else {
+                printf("thank you for reading");
+                goto label;
+            }
+            printf("wanna continue??");
+            printf("1) yes ");
+            printf("2) No");
+            scanf("%d",&reading_choice3);
+            clrscr();
+            if(reading_choice3==1) {
+                printf("  [ PAGE 5 OF 5 : MAKING ALONE TIME ADDICTIVE ]\n");
+                printf("  ------------------------------------------------------------------\n");
+                printf("  When you see real progress from working on yourself, solitude\n");
+                printf("  becomes addictive in the best way. You start protecting your peace,\n");
+                printf("  cutting out toxic habits or comparisons, and filling your schedule\n");
+                printf("  with hobbies that genuinely bring you joy.\n\n");
+                printf("  Ultimately, mastering solitude builds complete emotional and\n");
+                printf("  personal independence. You learn that other people should be a\n");
+                printf("  wonderful addition to your life--never the sole source of your\n");
+                printf("  happiness or identity.\n\n");
+
+                printf("+====================================================================+\n");
+                printf("|                           END OF BOOK                              |\n");
+                printf("+====================================================================+\n");
+                printf("wow!!! you just completed one book\n");
+            }
+            break;
+            case 3:
+            
+            }
+
+
         }
-
-
     }
-}
